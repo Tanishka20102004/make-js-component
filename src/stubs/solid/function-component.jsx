@@ -1,0 +1,7 @@
+export const {{componentName}} = () => {
+  return (
+    <div>
+      {{componentName}}
+    </div>
+  );
+};
